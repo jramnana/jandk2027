@@ -452,11 +452,7 @@
         color:var(--taupe)
     }
 
-    .nav-rsvp {
-        padding: 9px 14px;
-        border: 1px solid var(--rose-deep);
-        color:var(--rose-deep) !important
-    }
+
 
     .nav-toggle {
         display: block;
@@ -546,26 +542,9 @@
         color: var(--rose-deep);
     }
 
-    .hero-rsvp-note {
-        margin: 12px 0 0;
-        font-size: 10px;
-        letter-spacing: .16em;
-        text-transform: uppercase;
-        color: var(--rose-deep);
-    }
 
-    .hero-rsvp {
-        display: inline-block;
-        margin-top: 30px;
-        padding: 13px 22px;
-        border: 1px solid var(--rose-deep);
-        color: var(--ivory);
-        background: var(--rose-deep);
-        text-decoration: none;
-        font-size: 11px;
-        letter-spacing: .16em;
-        text-transform: uppercase
-    }
+
+
 
     section {
         padding:64px 24px
@@ -588,7 +567,7 @@
         margin:0 auto 64px
     }
 
-    .welcome h2, .section-head h2, .split h2, .rsvp-panel h2 {
+    .welcome h2, .section-head h2, .split h2 {
         font-size: clamp(40px, 6vw, 76px);
         line-height:1
     }
@@ -820,45 +799,15 @@
         text-align:center
     }
 
-    .rsvp-panel {
-        max-width: 620px;
-        margin: 0 auto;
-        padding: 40px 24px;
-        background: var(--stone);
-        border: 1px solid var(--line);
-        text-align:center
-    }
 
-    .rsvp-countdown {
-        margin: 28px auto 30px;
-        display: flex;
-        justify-content:center
-    }
 
-    .rsvp-countdown div {
-        min-width: 160px;
-        padding: 18px 22px;
-        border: 1px solid rgba(139, 62, 74, .22);
-        background:rgba(251, 248, 244, .45)
-    }
 
-    .rsvp-countdown strong {
-        display: block;
-        font-family: var(--display);
-        font-size: 48px;
-        font-weight: 400;
-        line-height: 1;
-        color:var(--rose-deep)
-    }
 
-    .rsvp-countdown span {
-        display: block;
-        margin-top: 6px;
-        font-size: 10px;
-        letter-spacing: .16em;
-        text-transform: uppercase;
-        color: var(--taupe)
-    }
+
+
+
+
+
 
     .field {
         text-align: left;
@@ -894,9 +843,7 @@
         cursor:pointer
     }
 
-    #rsvp-confirm {
-        display:none
-    }
+
 
     .faq-list {
         max-width: 860px;
@@ -953,28 +900,16 @@
 }
 }
 
-.sticky-rsvp::after {
-    height: 48px;
-    min-width: 144px
-}
+
 }
 
-.sticky-rsvp::after {
-    height: 48px;
-    min-width: 144px
-}
+
 }
 
-.sticky-rsvp::after {
-    height: 48px;
-    min-width: 144px
-}
+
 }
 
-.sticky-rsvp::after {
-    height: 48px;
-    min-width: 144px
-}
+
 }
 
 .music-toggle {
@@ -1293,68 +1228,24 @@
         height:220px
     }
 
-    .rsvp-panel {
-        padding: 64px
-    }
+
 }
 
-/* FINAL STICKY RSVP OVERRIDE */
-.sticky-rsvp {
-    position: fixed !important;
-    left: 0 !important;
-    right: 0 !important;
-    bottom: 0 !important;
-    z-index: 9999 !important;
-    display: none !important;
-    align-items: center !important;
-    justify-content: center !important;
-    min-height: 86px !important;
-    padding: 18px 24px !important;
-    background: rgba(251, 248, 244, .68) !important;
-    backdrop-filter: blur(16px) !important;
-    -webkit-backdrop-filter: blur(16px) !important;
-    border-top: 1px solid rgba(139, 62, 74, .16) !important;
-    box-shadow: 0 -10px 30px rgba(45, 41, 38, .08) !important;
-    text-decoration: none !important;
-}
 
-body.site-unlocked .sticky-rsvp.is-visible {
-    display: flex !important;
-}
 
-.sticky-rsvp.hidden {
-    display: none !important;
-}
 
-.sticky-rsvp::after {
-    content: "RSVP NOW";
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 164px;
-    height: 54px;
-    padding: 0 30px;
-    background: var(--rose-deep);
-    color: var(--ivory);
-    font-size: 11px;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-}
 
-.sticky-rsvp span {
-    display: none
-}
+
+
+
+
+
+
 
 @media (max-width: 760px) {
-    .sticky-rsvp {
-        min-height: 76px !important;
-        padding: 14px 18px !important
-    }
 
-    .sticky-rsvp::after {
-        height: 48px;
-        min-width: 144px
-    }
+
+
 }
 
 /* FINAL MOBILE INVITE CENTERING OVERRIDE */
@@ -1409,63 +1300,21 @@ body.site-unlocked .sticky-rsvp.is-visible {
     }
 }
 
-/* FINAL STICKY RSVP GUARANTEE */
-.sticky-rsvp {
-    position: fixed !important;
-    left: 0 !important;
-    right: 0 !important;
-    bottom: 0 !important;
-    z-index: 9999 !important;
-    display: none !important;
-    align-items: center !important;
-    justify-content: center !important;
-    min-height: 86px !important;
-    padding: 18px 24px !important;
-    background: rgba(251, 248, 244, .68) !important;
-    backdrop-filter: blur(16px) !important;
-    -webkit-backdrop-filter: blur(16px) !important;
-    border-top: 1px solid rgba(139, 62, 74, .16) !important;
-    box-shadow: 0 -10px 30px rgba(45, 41, 38, .08) !important;
-    text-decoration: none !important;
-}
 
-body.site-unlocked .sticky-rsvp.is-visible {
-    display: flex !important
-}
 
-.sticky-rsvp.hidden {
-    display: none !important
-}
 
-.sticky-rsvp::after {
-    content: "RSVP NOW";
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 164px;
-    height: 54px;
-    padding: 0 30px;
-    background: var(--rose-deep);
-    color: var(--ivory);
-    font-size: 11px;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-}
 
-.sticky-rsvp span {
-    display: none
-}
+
+
+
+
+
+
 
 @media (max-width: 760px) {
-    .sticky-rsvp {
-        min-height: 76px !important;
-        padding: 14px 18px !important
-    }
 
-    .sticky-rsvp::after {
-        height: 48px;
-        min-width: 144px
-    }
+
+
 }
 
 
@@ -1495,9 +1344,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
     <button class="music-toggle sticky-music" id="music-toggle" type="button" aria-label="Play background music">♪</button>
 
     <div id="main-content">
-        <a class="sticky-rsvp" id="sticky-rsvp" href="#rsvp">
-            <span>RSVP</span>
-        </a>
         <header class="site-nav">
             <div class="nav-inner">
                 <a class="brand" href="#hero">
@@ -1510,7 +1356,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
                     <a href="#weekend">Weekend</a>
                     <a href="#travel">Travel</a>
                     <a href="#explore">Paros Guide</a>
-                    <a class="nav-rsvp" href="#rsvp">RSVP</a>
                 </nav>
             </div>
         </header>
@@ -1542,8 +1387,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
                         <span>Seconds</span>
                     </div>
                 </div>
-                <a class="hero-rsvp" href="#rsvp">RSVP Now</a>
-                <p class="hero-rsvp-note">Please RSVP by December 17</p>
             </div>
         </section>
         <section class="welcome">
@@ -1705,10 +1548,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
                 </div>
                 <div class="faq-list">
                     <div class="faq-item">
-                        <h3>When should I RSVP?</h3>
-                        <p>Please RSVP by December 17, 2026.</p>
-                    </div>
-                    <div class="faq-item">
                         <h3>How do I get to Paros?</h3>
                         <p>Fly into Athens, then take either a short domestic flight to Paros or a ferry from Piraeus.</p>
                     </div>
@@ -1719,63 +1558,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
                     <div class="faq-item">
                         <h3>May I bring my children?</h3>
                         <p>We've chosen to make our wedding an adults-only celebration. We hope this gives everyone the chance to relax, celebrate, and enjoy a weekend away. Thank you so much for understanding.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="rsvp">
-            <div class="section-inner">
-                <div class="rsvp-panel">
-                    <p class="eyebrow">RSVP</p>
-                    <h2>Kindly reply</h2>
-                    <p>Please RSVP by December 17, 2026.</p>
-                    <div class="rsvp-countdown">
-                        <div>
-                            <strong id="rsvp-days">–</strong>
-                            <span>Days to RSVP</span>
-                        </div>
-                    </div>
-                    <form id="rsvp-form">
-                        <div class="field">
-                            <label>Full name</label>
-                            <input name="fullName" required>
-                        </div>
-                        <div class="field">
-                            <label>Email</label>
-                            <input name="email" type="email" required>
-                        </div>
-                        <div class="field">
-                            <label>Phone number for SMS</label>
-                            <input name="phone" type="tel">
-                        </div>
-                        <div class="field">
-                            <label>Will you attend?</label>
-                            <select name="attending">
-                                <option>Joyfully attending</option>
-                                <option>Regretfully declining</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label>Guest count</label>
-                            <input name="guestCount" type="number" min="1" max="4">
-                        </div>
-                        <div class="field">
-                            <label>Dietary restrictions</label>
-                            <textarea name="dietary" rows="3"></textarea>
-                        </div>
-                        <div class="field">
-                            <label>Song request</label>
-                            <input name="songRequest">
-                        </div>
-                        <div class="field">
-                            <label>Notes</label>
-                            <textarea name="notes" rows="3"></textarea>
-                        </div>
-                        <button type="submit" class="btn">Send RSVP</button>
-                    </form>
-                    <div id="rsvp-confirm">
-                        <h3>Thank you.</h3>
-                        <p>Your RSVP has been noted.</p>
                     </div>
                 </div>
             </div>
@@ -1798,7 +1580,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
 
     const SITE_PASSWORD_HASH = "1efd2b2adeb0fd87acd67e315bc89266b1eba54d188d0857ac7ab73fd37dc79e";
     const WEDDING_DATE = "2027-05-28T18:00:00";
-    const RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbzQmzYAHICp3gIT-2xm3yLu4sradYBG6rtzt9IqmHLZqsYI6qoiVeDP6s4prnE99gDy/exec";
     const OPENOPENOPENWEATHER_API_KEY = "a82b385718fdded8c8bed495de739aca";
     (function() {
         const invite = document.getElementById("invite");
@@ -1890,18 +1671,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
         setInterval(n, 1e3)
     })();
     (function() {
-        const el = document.getElementById("rsvp-days");
-        if (!el)
-            return;
-        const target = new Date("2026-12-17T23:59:59").getTime();
-        function tick() {
-            const diff = target - Date.now();
-            el.textContent = diff <= 0 ? "0" : Math.ceil(diff / 864e5)
-        }
-        tick();
-        setInterval(tick, 36e5)
-    })();
-    (function() {
         const t = document.getElementById("nav-toggle"),
             e = document.getElementById("nav-menu");
         if (!t || !e)
@@ -1928,46 +1697,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
         next?.addEventListener("click", () => go(i + 1));
 
         setInterval(() => go(i + 1), 3000);
-    })();
-    (function() {
-        const form = document.getElementById("rsvp-form");
-        const confirm = document.getElementById("rsvp-confirm");
-        if (!form)
-            return;
-
-        form.addEventListener("submit", async e => {
-            e.preventDefault();
-
-            const submitButton = form.querySelector("button[type='submit']");
-            const data = Object.fromEntries(new FormData(form).entries());
-            data.submittedAt = new Date().toISOString();
-
-            try {
-                if (!RSVP_ENDPOINT || RSVP_ENDPOINT.includes("PASTE_"))
-                    throw new Error("Missing RSVP endpoint");
-
-                if (submitButton) {
-                    submitButton.disabled = true;
-                    submitButton.textContent = "Sending...";
-                }
-
-                await fetch(RSVP_ENDPOINT, {
-                    method: "POST",
-                    mode: "no-cors",
-                    body: new URLSearchParams(data)
-                });
-
-                form.style.display = "none";
-                confirm.style.display = "block";
-            } catch (err) {
-                console.warn("RSVP failed:", err);
-                alert("RSVP could not be submitted. Please try again or contact Jeremy & Kimia.");
-                if (submitButton) {
-                    submitButton.disabled = false;
-                    submitButton.textContent = "Send RSVP";
-                }
-            }
-        });
     })();
     (async function() {
         const el = document.getElementById("weather-pill");
@@ -2098,41 +1827,6 @@ body.site-unlocked .sticky-rsvp.is-visible {
     })();
 
 
-    (function() {
-        const sticky = document.getElementById("sticky-rsvp");
-        const heroButton = document.querySelector(".hero-rsvp");
-        const rsvpSection = document.getElementById("rsvp");
-        if (!sticky || !heroButton)
-            return;
-
-        const deadline = new Date("2026-12-17T23:59:59").getTime();
-
-        function updateStickyRsvp() {
-            const unlocked = document.body.classList.contains("site-unlocked");
-            const expired = Date.now() > deadline;
-
-            const heroButtonPageBottom = heroButton.getBoundingClientRect().bottom + window.scrollY;
-            const hasPassedHeroButton = window.scrollY > heroButtonPageBottom + 24;
-
-            const rsvpTop = rsvpSection ? rsvpSection.getBoundingClientRect().top + window.scrollY : Infinity;
-            const nearRsvp = window.scrollY + window.innerHeight > rsvpTop + 80;
-
-            const show = unlocked && !expired && hasPassedHeroButton && !nearRsvp;
-
-            sticky.classList.toggle("is-visible", show);
-            sticky.classList.toggle("hidden", !show);
-        }
-
-        window.addEventListener("scroll", updateStickyRsvp, {
-            passive: true
-        });
-        window.addEventListener("resize", updateStickyRsvp);
-        document.addEventListener("visibilitychange", updateStickyRsvp);
-        setInterval(updateStickyRsvp, 500);
-        updateStickyRsvp();
-
-        window.updateStickyRsvp = updateStickyRsvp;
-    })();
     </script>
 </body>
 </html>
